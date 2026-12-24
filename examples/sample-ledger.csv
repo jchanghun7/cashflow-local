@@ -1,0 +1,9 @@
+date,type,category,amount,memo
+2026-01-05,income,client-project,3500000,"웹 리뉴얼 1차 잔금"
+2026-01-12,expense,software,89000,"클라우드·도메인 구독"
+2026-01-18,income,consulting,1200000,"기술 자문료"
+2026-01-25,expense,office,450000,"공유오피스 월 이용료"
+2026-02-03,income,client-project,4800000,"MVP 개발 계약금"
+2026-02-14,expense,equipment,620000,"작업용 모니터 구입"
+2026-02-22,expense,outsourcing,340000,"디자인 외주 정산"
+2026-03-02,income,retainer,2500000,"월간 유지보수"

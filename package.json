@@ -1,0 +1,38 @@
+{
+  "name": "cashflow-local",
+  "version": "1.0.0",
+  "description": "Zero-dependency local-first cashflow & tax reserve CLI for Korean freelancers and solo businesses (프리랜서·1인 사업자 불규칙 수입 세금 적립 & 가용 현금 계산기)",
+  "type": "module",
+  "main": "./src/calculator.js",
+  "bin": {
+    "cashflow-local": "./bin/cashflow.js",
+    "cashflow": "./bin/cashflow.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "cashflow",
+    "freelancer",
+    "korea-tax",
+    "vat",
+    "income-tax",
+    "local-first",
+    "cli",
+    "zero-dependency",
+    "프리랜서",
+    "종합소득세",
+    "부가세",
+    "현금흐름"
+  ],
+  "author": "OneSource Lab <https://ctee.kr/place/onesourcelab>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jchanghun7/cashflow-local.git"
+  },
+  "homepage": "https://ctee.kr/place/onesourcelab"
+}
